@@ -1,6 +1,5 @@
 # 💫 About Me:
-I am an aspiring Data Analyst interested in exploring data and finding meaningful insights. I am currently learning Python, SQL, Excel, and Power BI. I enjoy working on data analytics projects, creating dashboards, and improving my technical skills. I am always excited to learn new technologies and collaborate on interesting projects.
-
+I am an aspiring Data Analyst with a strong interest in data analysis and visualization. I have worked on projects using MS Excel and Power BI, including sales dashboards and data analysis. I am currently developing my skills in Python, SQL, and Tableau. I enjoy analyzing data, identifying trends, and transforming information into meaningful business insights.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ravalika-aleti-3122b2393/) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Ravalika Aleti) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:aletiravalika@gmail.com) 
